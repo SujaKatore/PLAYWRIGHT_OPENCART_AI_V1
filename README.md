@@ -1,4 +1,4 @@
-# 🎭 Playwright + TypeScript E-Commerce Test Automation Framework
+# 🎭 Playwright + TypeScript E2E Test Automation Framework
 
 > Enterprise-grade, end-to-end test automation for an OpenCart storefront — **UI, API, and database** — built with Playwright, TypeScript, the Page Object Model, custom fixtures, and a purpose-built analytics reporter.
 
