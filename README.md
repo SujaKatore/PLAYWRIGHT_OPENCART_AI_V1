@@ -368,7 +368,7 @@ PLAYWRIGHT_OPENCART_AI/
 
 ```bash
 # 1. Clone
-git clone https://github.com/sagar-bankar/PLAYWRIGHT_OPENCART_AI_V1.git
+git clone https://github.com/SujaKatore/PLAYWRIGHT_OPENCART_AI_V1.git
 cd PLAYWRIGHT_OPENCART_AI_V1
 
 # 2. Install dependencies
@@ -518,11 +518,11 @@ test("Add product to cart test @master @sanity @regression @web", async (...) =>
 
 ## Author
 
-**Sagar Bankar** — Software Engineer / SDET
+**Suja Katore** — Software Engineer / SDET
 
 Built as a demonstration of production-grade test automation: architecture, maintainability, observability, and CI/CD — not just test scripts.
 
-- GitHub: [@sagar-bankar](https://github.com/sagar-bankar)
+- GitHub: [@SujaKatore](https://github.com/SujaKatore)
 
 ---
 
